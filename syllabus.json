@@ -1,0 +1,4256 @@
+[
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Federal setup of India"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Lok Sabha: term and composition"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Lok Sabha: qualifications for membership"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Sessions and quorum"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Question hour and types of questions (starred, unstarred, short notice)"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Zero hour"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Adjournment motion"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "No-confidence motion"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Anti-Defection Law provisions"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Passing of Ordinary Bills"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Passing of Money Bills"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Speaker: election, removal, functions"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Rajya Sabha: composition and qualifications"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Rajya Sabha: election and term"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Presiding Officer of Rajya Sabha"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Powers of Union Parliament (legislative, financial, judicial, electoral, amendment, control over executive)"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Legislature",
+    "topic": "Exclusive powers of Lok Sabha and Rajya Sabha"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "The President: qualifications for election"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Electoral College"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Reason for indirect election"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Term of office and impeachment procedure"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Executive powers of President"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Legislative powers of President"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Financial powers of President"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Judicial powers of President"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Discretionary powers of President"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Emergency powers of President"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "The Vice-President: qualifications and removal"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Vice-President: term and powers"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Prime Minister: appointment"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Council of Ministers: formation and tenure"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Functions of Council of Ministers (policy, admin, legislative, financial, emergency)"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Position and powers of Prime Minister"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Collective responsibility"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Individual responsibility"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Union Executive",
+    "topic": "Council of Ministers vs Cabinet"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Judiciary",
+    "topic": "Supreme Court: composition and qualifications of judges"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Judiciary",
+    "topic": "Supreme Court: appointment procedure"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Judiciary",
+    "topic": "Independence of Judiciary"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Judiciary",
+    "topic": "Original jurisdiction"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Judiciary",
+    "topic": "Appellate jurisdiction"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Judiciary",
+    "topic": "Advisory jurisdiction"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Judiciary",
+    "topic": "Revisory jurisdiction"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Judiciary",
+    "topic": "Judicial Review"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Judiciary",
+    "topic": "Court of Record"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Judiciary",
+    "topic": "Enforcement of Fundamental Rights and Writs"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Judiciary",
+    "topic": "High Courts: composition and qualifications"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Judiciary",
+    "topic": "High Courts: jurisdiction and functions"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Judiciary",
+    "topic": "Subordinate Courts: District Judge vs Sessions Court"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Judiciary",
+    "topic": "Lok Adalats: meaning and advantages"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "First War of Independence 1857: political causes"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "1857: socio-religious causes"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "1857: economic causes"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "1857: military causes"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Consequences of 1857 - administrative changes"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Queen Victoria's Proclamation"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Relations with Princely states"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Changes in the Army"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Economic exploitation as factor for Nationalism"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Repressive colonial policies"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Contribution of Raja Rammohan Roy"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Contribution of Jyotiba Phule"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Contribution of Swami Dayananda Saraswati"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Contribution of Swami Vivekananda"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Role of the Press"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Foundation of Indian National Congress - year and founder"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Immediate objectives of INC"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "First two sessions and Presidents"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Early Nationalists: objectives and methods"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Contribution of Dadabhai Naoroji"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Contribution of Surendranath Banerjee"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Contribution of Gopal Krishna Gokhale"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Partition of Bengal - causes"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Surat Split of 1907"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Assertive Nationalists: objectives and methods"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Contribution of Bal Gangadhar Tilak"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Contribution of Bipin Chandra Pal"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Contribution of Lala Lajpat Rai"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Muslim League: formation and objectives"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Indian National Movement (1857-1917)",
+    "topic": "Lucknow Pact 1916: signatories and impact"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Non-Cooperation Movement: Khilafat Movement"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Non-Cooperation Movement: Rowlatt Act"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Jallianwala Bagh Tragedy"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Non-Cooperation programme and suspension"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Chauri Chaura incident"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Civil Disobedience Movement: Simon Commission reaction"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Poorna Swaraj Declaration (Lahore Session 1929)"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Dandi March"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Gandhi-Irwin Pact"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Second Round Table Conference"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Renewal of Civil Disobedience Movement"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Quit India Movement: Cripps Mission failure"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Quit India Movement: Japanese threat"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Quit India Resolution and significance"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Forward Bloc: objectives"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "INA: founder and contribution of Subhas Chandra Bose"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Cabinet Mission Plan"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Mountbatten Plan"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "Mass Phase of National Movement (1915-1947)",
+    "topic": "Indian Independence Act 1947"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "First World War: causes (Nationalism and Imperialism)"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "First World War: Armament Race"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "First World War: division of Europe and Sarajevo crisis"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Treaty of Versailles"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Formation of League of Nations"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Objectives of League of Nations"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Rise of Fascism in Italy"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Rise of Nazism in Germany"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Similarity between Fascism and Nazism"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Second World War: dissatisfaction with Treaty of Versailles"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Second World War: Policy of Appeasement"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Japanese invasion of China"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Failure of League of Nations"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Hitler's invasion of Poland"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Attack on Pearl Harbour"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Bombing of Hiroshima and Nagasaki"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Consequences: Defeat of Axis Powers"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Formation of United Nations"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Cold War: meaning"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "NATO and WARSAW"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "UN: objectives"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "General Assembly, Security Council, ICJ"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "UNICEF, WHO, UNESCO"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Universal Declaration of Human Rights"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Non-Aligned Movement: meaning and objectives"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Panchsheel: meaning"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Role of Jawaharlal Nehru"
+  },
+  {
+    "subject": "History & Civics",
+    "unit": "",
+    "chapter": "The Contemporary World",
+    "topic": "Architects of NAM"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Paper 1: English Language",
+    "topic": "Composition writing (300-350 words)"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Paper 1: English Language",
+    "topic": "Letter writing - formal"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Paper 1: English Language",
+    "topic": "Letter writing - friendly"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Paper 1: English Language",
+    "topic": "Notice writing"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Paper 1: English Language",
+    "topic": "Email writing"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Paper 1: English Language",
+    "topic": "Unseen passage - vocabulary in context"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Paper 1: English Language",
+    "topic": "Unseen passage - comprehension questions"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Paper 1: English Language",
+    "topic": "Unseen passage - summary writing"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Paper 1: English Language",
+    "topic": "Functional grammar - prepositions"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Paper 1: English Language",
+    "topic": "Functional grammar - conjunctions"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Paper 1: English Language",
+    "topic": "Functional grammar - verbs"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Paper 1: English Language",
+    "topic": "Functional grammar - sentence structure"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Drama - Julius Caesar",
+    "topic": "Act III"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Drama - Julius Caesar",
+    "topic": "Act IV"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Drama - Julius Caesar",
+    "topic": "Act V"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Prose - Treasure Chest",
+    "topic": "With the Photographer - Stephen Leacock"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Prose - Treasure Chest",
+    "topic": "The Elevator - William Sleator"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Prose - Treasure Chest",
+    "topic": "The Girl Who Can - Ama Ata Aidoo"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Prose - Treasure Chest",
+    "topic": "The Pedestrian - Ray Bradbury"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Prose - Treasure Chest",
+    "topic": "The Last Lesson - Alphonse Daudet"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Poetry - Treasure Chest",
+    "topic": "Haunted Houses - H.W. Longfellow"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Poetry - Treasure Chest",
+    "topic": "The Glove and the Lions - Leigh Hunt"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Poetry - Treasure Chest",
+    "topic": "When Great Trees Fall - Maya Angelou"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Poetry - Treasure Chest",
+    "topic": "A Considerable Speck - Robert Frost"
+  },
+  {
+    "subject": "English",
+    "unit": "",
+    "chapter": "Poetry - Treasure Chest",
+    "topic": "The Power of Music - Sukumar Ray"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Moment of a force (torque)"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Clockwise and anticlockwise moments"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Conditions for equilibrium"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Principle of moments"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Centre of gravity"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Uniform circular motion"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Centripetal vs centrifugal force"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Work - definition and formula"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Energy - definition"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Units of work and energy"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Power - definition and units"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Types of energy - chemical, mechanical, heat, electrical, nuclear, light, sound"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Potential energy"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Kinetic energy"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Machines as force multipliers"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Mechanical advantage, velocity ratio, efficiency"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Levers - classes and examples"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Pulley systems"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Force, Work, Power and Energy",
+    "topic": "Principle of Conservation of energy"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "Refraction through glass block"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "Refraction through triangular prism"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "Real and apparent depth"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "Laws of refraction"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "Refractive index"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "Total internal reflection"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "Critical angle"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "TIR in triangular glass prism"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "Lenses - converging and diverging"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "Characteristics of images formed by lenses"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "Magnifying glass"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "Lens formula and sign convention"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "Power of a lens"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "Triangular prism - visible spectrum"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "Electromagnetic spectrum"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Light",
+    "topic": "Scattering of light"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Sound",
+    "topic": "Reflection of sound waves - echoes"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Sound",
+    "topic": "Natural, damped, forced vibrations"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Sound",
+    "topic": "Resonance"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Sound",
+    "topic": "Loudness, pitch and quality of sound"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Sound",
+    "topic": "Sound level in decibels"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Sound",
+    "topic": "Noise pollution"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Electricity and Magnetism",
+    "topic": "Ohm's Law"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Electricity and Magnetism",
+    "topic": "EMF, potential difference, resistance"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Electricity and Magnetism",
+    "topic": "Resistances in series and parallel"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Electricity and Magnetism",
+    "topic": "Internal resistance"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Electricity and Magnetism",
+    "topic": "Electrical power and energy"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Electricity and Magnetism",
+    "topic": "Household circuits - main circuit"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Electricity and Magnetism",
+    "topic": "Fuses, earthing, safety precautions"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Electricity and Magnetism",
+    "topic": "Three-pin plugs and colour coding"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Electricity and Magnetism",
+    "topic": "Magnetic effect of current"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Electricity and Magnetism",
+    "topic": "Electromagnetic induction"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Electricity and Magnetism",
+    "topic": "Transformer"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Heat",
+    "topic": "Calorimetry - specific heat capacity"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Heat",
+    "topic": "Principle of method of mixtures"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Heat",
+    "topic": "Latent heat - change of state"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Heat",
+    "topic": "Specific latent heat of fusion"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Modern Physics",
+    "topic": "Radioactivity - nucleus, atomic number, mass number"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Modern Physics",
+    "topic": "Alpha, beta, gamma radiation"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Modern Physics",
+    "topic": "Uses of radioactivity"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Modern Physics",
+    "topic": "Background radiation and safety precautions"
+  },
+  {
+    "subject": "Physics",
+    "unit": "",
+    "chapter": "Modern Physics",
+    "topic": "Nuclear fission and fusion"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Four figure grid reference"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Six figure grid reference"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Contour and contour interval definition"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Landforms marked by contours - steep slope"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Landforms marked by contours - gentle slope"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Landforms marked by contours - hill, ridge, escarpment"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Triangulated height and spot height"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Relative height/depth"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Colour tints and conventional symbols"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Types of scale (Statement, RF, Linear)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Measuring distances"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Calculating area (full grid square)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Marking directions (eight cardinal points)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Site of villages/towns/settlements"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Land use/land cover"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Means of transport (metalled, unmetalled, cart track, pack track, footpath)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Identification of drainage pattern (dendritic, trellised, radial)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Settlement patterns (clustered, dispersed)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Topographical Maps",
+    "topic": "Natural and man-made features"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Map of India",
+    "topic": "Mountains, Peaks and Plateaus (marking)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Map of India",
+    "topic": "Plains (marking)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Map of India",
+    "topic": "Desert - Thar (marking)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Map of India",
+    "topic": "Rivers (identification)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Map of India",
+    "topic": "Water Bodies (marking)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Map of India",
+    "topic": "Passes - Karakoram (marking)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Map of India",
+    "topic": "Latitude and Longitudes (identification)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Map of India",
+    "topic": "Direction of Winds (marking)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Map of India",
+    "topic": "Distribution of Minerals (identification)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Map of India",
+    "topic": "Soil Distribution (marking)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Map of India",
+    "topic": "Cities (identification)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Map of India",
+    "topic": "Population distribution (marking)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Climate",
+    "topic": "Distribution of Temperature"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Climate",
+    "topic": "Distribution of Rainfall"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Climate",
+    "topic": "Winds in Summer and Winter"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Climate",
+    "topic": "Factors affecting climate of India"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Climate",
+    "topic": "Monsoon mechanism"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Climate",
+    "topic": "Seasons: Summer, Monsoon, Retreating Monsoon, Winter"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Climate",
+    "topic": "Temperature and pressure conditions"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Climate",
+    "topic": "Local winds and precipitation"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Climate",
+    "topic": "Interpretation of climate data"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Soil Resources",
+    "topic": "Types of soil (alluvial, black, red, laterite)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Soil Resources",
+    "topic": "Mode of formation and distribution"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Soil Resources",
+    "topic": "Composition and characteristics"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Soil Resources",
+    "topic": "Soil Erosion - meaning, agents, causes"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Soil Resources",
+    "topic": "Soil Conservation - importance and methods"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Natural Vegetation",
+    "topic": "Importance of forests"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Natural Vegetation",
+    "topic": "Types of vegetation and distribution"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Natural Vegetation",
+    "topic": "Tropical evergreen, deciduous, desert, littoral, mountain vegetation"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Natural Vegetation",
+    "topic": "Forest conservation - afforestation, reforestation"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Natural Vegetation",
+    "topic": "Social forestry, agroforestry, Van Mahotsav"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Water Resources",
+    "topic": "Sources - surface and ground water"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Water Resources",
+    "topic": "Need for conservation"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Water Resources",
+    "topic": "Rain water harvesting"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Water Resources",
+    "topic": "Irrigation methods - wells, tube well, tanks, canal, drip, sprinkler"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Mineral and Energy Resources",
+    "topic": "Iron ore - uses and distribution"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Mineral and Energy Resources",
+    "topic": "Manganese - uses and distribution"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Mineral and Energy Resources",
+    "topic": "Copper - uses and distribution"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Mineral and Energy Resources",
+    "topic": "Bauxite - uses and distribution"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Mineral and Energy Resources",
+    "topic": "Conventional Sources - Coal"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Mineral and Energy Resources",
+    "topic": "Conventional Sources - Petroleum"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Mineral and Energy Resources",
+    "topic": "Conventional Sources - Natural gas"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Mineral and Energy Resources",
+    "topic": "Hydel power - Bhakra Nangal Dam and Hirakud"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Mineral and Energy Resources",
+    "topic": "Non-conventional Sources - Solar, wind, tidal, geothermal, nuclear, bio-gas"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Agriculture",
+    "topic": "Importance and problems of Indian Agriculture"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Agriculture",
+    "topic": "Green Revolution"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Agriculture",
+    "topic": "Types of farming - subsistence, commercial"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Agriculture",
+    "topic": "Intensive, extensive, plantation, mixed farming"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Agriculture",
+    "topic": "Agricultural seasons - rabi, kharif, zayad"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Agriculture",
+    "topic": "Rice - cultivation and distribution"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Agriculture",
+    "topic": "Wheat - cultivation and distribution"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Agriculture",
+    "topic": "Millets and pulses"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Agriculture",
+    "topic": "Sugarcane"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Agriculture",
+    "topic": "Oilseeds - groundnut, mustard, soya bean"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Agriculture",
+    "topic": "Cotton, jute and tea"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Manufacturing Industries",
+    "topic": "Importance and classification"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Manufacturing Industries",
+    "topic": "Agro based Industry - Sugar"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Manufacturing Industries",
+    "topic": "Agro based Industry - Textile (Cotton and Silk)"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Manufacturing Industries",
+    "topic": "Mineral based Industry - Iron & Steel plants"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Manufacturing Industries",
+    "topic": "Petro Chemical and Electronics"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Transport",
+    "topic": "Roadways - factors, advantages, disadvantages"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Transport",
+    "topic": "Expressways, national highways, NSEW Corridor, Golden Quadrilateral"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Transport",
+    "topic": "Railways - factors, advantages, disadvantages"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Transport",
+    "topic": "Airways - advantages, disadvantages"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Transport",
+    "topic": "Waterways - inland and coastal"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Waste Management",
+    "topic": "Impact of waste accumulation"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Waste Management",
+    "topic": "Need for waste management"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Waste Management",
+    "topic": "Global warming, acid rain, eutrophication, biomagnification, thermal pollution"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Waste Management",
+    "topic": "Methods of safe disposal - segregation, dumping, composting"
+  },
+  {
+    "subject": "Geography",
+    "unit": "",
+    "chapter": "Waste Management",
+    "topic": "Reducing, reusing, recycling waste"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Commercial Mathematics (10-12) Marks",
+    "topic": "GST computation including discounts"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Commercial Mathematics",
+    "topic": "GST - list-price, profit, loss"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Commercial Mathematics",
+    "topic": "GST - basic/cost price including inverse cases"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Commercial Mathematics",
+    "topic": "SGST and CGST"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Commercial Mathematics",
+    "topic": "Recurring Deposit Accounts - interest computation"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Commercial Mathematics",
+    "topic": "Recurring Deposit - maturity value"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Commercial Mathematics",
+    "topic": "Shares - Face/Nominal Value, Market Value"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Commercial Mathematics",
+    "topic": "Shares - Dividend, Rate of Dividend, Premium"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Commercial Mathematics",
+    "topic": "Income and Return formulae"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra (24-28) Marks",
+    "topic": "Linear Inequations - solving algebraically"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Linear Inequations - set notation form"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Linear Inequations - representation on number line"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Quadratic Equations - nature of roots"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Quadratic Equations - solving by factorisation"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Quadratic Equations - solving using formula"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Simple quadratic equation problems"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Ratio and Proportion - proportion, continued proportion"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Componendo, dividendo, alternendo, invertendo"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Factorisation - Factor Theorem"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Factorisation - Remainder Theorem"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Factorising polynomial completely"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Matrices - order, row and column matrices"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Matrices - compatibility for addition and multiplication"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Matrices - null and identity matrices"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Matrices - addition and subtraction"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Matrices - multiplication by scalar and matrix"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Arithmetic Progression - general term"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Arithmetic Progression - sum of n terms"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Geometric Progression - general term"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "Geometric Progression - sum of n terms"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Algebra",
+    "topic": "AP/GP - simple applications"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Cordinate Geometry",
+    "topic": "Reflection - point in a line"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Cordinate Geometry",
+    "topic": "Reflection - point in origin"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Cordinate Geometry",
+    "topic": "Invariant points"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Cordinate Geometry",
+    "topic": "Section formula and Midpoint formula"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Cordinate Geometry",
+    "topic": "Centroid of a triangle"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Cordinate Geometry",
+    "topic": "Equation of a line - slope-intercept form"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Cordinate Geometry",
+    "topic": "Equation of a line - two-point form"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Cordinate Geometry",
+    "topic": "Concept of slope/gradient"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Cordinate Geometry",
+    "topic": "Concept of y-intercept"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Cordinate Geometry",
+    "topic": "Conditions for parallel/perpendicular lines"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry (16-20 marks)",
+    "topic": "Similarity - as size transformation"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Similarity - comparison with congruency"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Similarity conditions - SSS, SAS, AA"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Basic Proportionality Theorem"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Areas of similar triangles"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Applications to maps and models"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Loci - locus of point at fixed distance"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Loci - locus equidistant from two lines"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Loci - locus equidistant from two points"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Circles - Angle at centre vs circumference"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Circles - Angles in same segment"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Circles - Angle in semicircle"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Cyclic quadrilateral - opposite angles"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Cyclic quadrilateral - exterior angle"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Tangent and radius perpendicularity"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Two circles touching - point of contact"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Tangents from external point"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Intersecting chords theorem"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Tangent-chord angle (alternate segment theorem)"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Construction of tangents from external point"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Circumscribing and inscribing circle on triangle"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Geometry",
+    "topic": "Circumscribing and inscribing circle on hexagon"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Mensuration (8-10) Marks",
+    "topic": "Surface area and volume of Cylinder"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Mensuration",
+    "topic": "Surface area and volume of Cone"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Mensuration",
+    "topic": "Surface area and volume of Sphere"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Mensuration",
+    "topic": "Combination of solids"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Mensuration",
+    "topic": "Melting and recasting problems"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Trigonometry (10-12) Marks",
+    "topic": "Trigonometric identities"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Trigonometry",
+    "topic": "Heights and distances - angle of elevation"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Trigonometry",
+    "topic": "Heights and distances - angle of depression"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Statistics (10-12) Marks",
+    "topic": "Mean, median, mode for raw/arrayed data"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Statistics",
+    "topic": "Mean, median class, modal class for grouped data"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Statistics",
+    "topic": "Mean by Direct method"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Statistics",
+    "topic": "Mean by Short-cut method"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Statistics",
+    "topic": "Mean by Step-deviation method"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Statistics",
+    "topic": "Histograms"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Statistics",
+    "topic": "Less than Ogive"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Statistics",
+    "topic": "Finding mode from histogram"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Statistics",
+    "topic": "Quartiles and median from ogive"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Statistics",
+    "topic": "Inter Quartile range"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Probability",
+    "topic": "Random experiments and sample space"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Probability",
+    "topic": "Events and definition of probability"
+  },
+  {
+    "subject": "Mathematics",
+    "unit": "",
+    "chapter": "Probability",
+    "topic": "Simple problems on single events"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Periodic Properties and Variations",
+    "topic": "Atomic size trends"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Periodic Properties and Variations",
+    "topic": "Metallic character trends"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Periodic Properties and Variations",
+    "topic": "Non-metallic character trends"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Periodic Properties and Variations",
+    "topic": "Ionisation potential trends"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Periodic Properties and Variations",
+    "topic": "Electron affinity trends"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Periodic Properties and Variations",
+    "topic": "Electronegativity trends"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Periodic Properties and Variations",
+    "topic": "Periodicity based on atomic number"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Periodic Properties and Variations",
+    "topic": "Modern periodic table up to period 4"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Periodic Properties and Variations",
+    "topic": "Alkali metals and halogen groups"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Chemical Bonding",
+    "topic": "Electrovalent bonding - electron dot structure"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Chemical Bonding",
+    "topic": "Properties of electrovalent compounds"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Chemical Bonding",
+    "topic": "Covalent bonding - electron dot structure"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Chemical Bonding",
+    "topic": "Non-polar covalent compounds"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Chemical Bonding",
+    "topic": "Polar covalent compounds"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Chemical Bonding",
+    "topic": "Properties of covalent compounds"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Chemical Bonding",
+    "topic": "Comparison of electrovalent and covalent compounds"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Chemical Bonding",
+    "topic": "Coordinate bonding - definition"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Chemical Bonding",
+    "topic": "Formation of hydronium and ammonium ion"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Acids, Bases and Salts",
+    "topic": "Definitions of acids, bases, salts"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Acids, Bases and Salts",
+    "topic": "Ions in mineral acids, alkalis, salts"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Acids, Bases and Salts",
+    "topic": "Acid-base indicators and pH paper"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Acids, Bases and Salts",
+    "topic": "Ionisation/dissociation of acids, bases, salts"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Acids, Bases and Salts",
+    "topic": "pH scale"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Acids, Bases and Salts",
+    "topic": "Types of salts - normal, acid, basic, complex"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Acids, Bases and Salts",
+    "topic": "Action of dilute acids on salts"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Acids, Bases and Salts",
+    "topic": "Methods of preparation of normal salts"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Acids, Bases and Salts",
+    "topic": "Direct combination method"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Acids, Bases and Salts",
+    "topic": "Displacement method"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Acids, Bases and Salts",
+    "topic": "Precipitation (double decomposition)"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Acids, Bases and Salts",
+    "topic": "Neutralization of insoluble base"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Acids, Bases and Salts",
+    "topic": "Neutralisation of alkali (titration)"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Acids, Bases and Salts",
+    "topic": "Action of dilute acids on carbonates"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Analytical Chemistry",
+    "topic": "Action of Ammonium Hydroxide on salts of Fe, Cu, Zn, Pb"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Analytical Chemistry",
+    "topic": "Action of Sodium Hydroxide on salts of Fe, Cu, Zn, Pb"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Analytical Chemistry",
+    "topic": "Special action of Ammonium Hydroxide on copper salts"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Analytical Chemistry",
+    "topic": "Action of alkalis on aluminium, zinc, lead (amphoteric nature)"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Mole Concept and Stoichiometry",
+    "topic": "Gay Lussac's Law of Combining Volumes"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Mole Concept and Stoichiometry",
+    "topic": "Avogadro's Law"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Mole Concept and Stoichiometry",
+    "topic": "Molar volume concept"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Mole Concept and Stoichiometry",
+    "topic": "Atomicity of hydrogen, oxygen, nitrogen, chlorine"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Mole Concept and Stoichiometry",
+    "topic": "Vapour Density and molecular mass"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Mole Concept and Stoichiometry",
+    "topic": "Empirical and molecular formula"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Mole Concept and Stoichiometry",
+    "topic": "Mole and relation to mass"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Mole Concept and Stoichiometry",
+    "topic": "Gram atomic mass and gram molecular mass"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Mole Concept and Stoichiometry",
+    "topic": "Calculations based on chemical equations"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Electrolysis",
+    "topic": "Electrolytes and non-electrolytes"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Electrolysis",
+    "topic": "Strong and weak electrolytes"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Electrolysis",
+    "topic": "Electrolysis definition - anode, cathode, anion, cation"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Electrolysis",
+    "topic": "Oxidation and reduction (electron basis)"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Electrolysis",
+    "topic": "Migration of ions - selective discharge"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Electrolysis",
+    "topic": "Electrolysis of molten lead bromide"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Electrolysis",
+    "topic": "Electrolysis of acidified water"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Electrolysis",
+    "topic": "Electrolysis of copper sulphate solution"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Electrolysis",
+    "topic": "Electroplating with nickel and silver"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Electrolysis",
+    "topic": "Electro refining of copper"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Metallurgy",
+    "topic": "Occurrence of metals - mineral and ore"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Metallurgy",
+    "topic": "Common ores of iron, aluminium, zinc"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Metallurgy",
+    "topic": "Pulverization and dressing of ore"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Metallurgy",
+    "topic": "Roasting and calcination"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Metallurgy",
+    "topic": "Reduction of metallic oxides"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Metallurgy",
+    "topic": "Extraction of Aluminium - Baeyer's Process"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Metallurgy",
+    "topic": "Extraction of Aluminium - Hall Heroult's process"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Metallurgy",
+    "topic": "Alloys and Amalgams"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Compounds",
+    "topic": "Hydrogen Chloride - preparation and properties"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Compounds",
+    "topic": "Hydrogen Chloride - fountain experiment"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Compounds",
+    "topic": "Ammonia - laboratory preparation"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Compounds",
+    "topic": "Ammonia - manufacture by Haber's Process"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Compounds",
+    "topic": "Ammonia - reactions and uses"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Compounds",
+    "topic": "Nitric Acid - laboratory preparation"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Compounds",
+    "topic": "Nitric Acid - manufacture by Ostwald's process"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Compounds",
+    "topic": "Nitric Acid - as oxidising agent"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Compounds",
+    "topic": "Sulphuric Acid - manufacture by Contact Process"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Compounds",
+    "topic": "Sulphuric Acid - as dilute acid"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Compounds",
+    "topic": "Sulphuric Acid - as oxidizing agent"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Study of Compounds",
+    "topic": "Sulphuric Acid - as dehydrating agent"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Organic Chemistry",
+    "topic": "Unique nature of carbon - tetravalency, catenation"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Organic Chemistry",
+    "topic": "Structure and isomerism"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Organic Chemistry",
+    "topic": "Homologous series"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Organic Chemistry",
+    "topic": "Simple nomenclature (IUPAC)"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Organic Chemistry",
+    "topic": "Alkanes - general formula and preparation"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Organic Chemistry",
+    "topic": "Alkenes - preparation"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Organic Chemistry",
+    "topic": "Alkynes - preparation"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Organic Chemistry",
+    "topic": "Addition reactions of alkenes and alkynes"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Organic Chemistry",
+    "topic": "Alcohols - ethanol preparation and properties"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Organic Chemistry",
+    "topic": "Denatured and methylated alcohol"
+  },
+  {
+    "subject": "Chemistry",
+    "unit": "",
+    "chapter": "Organic Chemistry",
+    "topic": "Carboxylic acids - acetic acid properties and uses"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Revision of Class IX Syllabus",
+    "topic": "OOP concepts and Java basics"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Revision of Class IX Syllabus",
+    "topic": "Objects and Classes"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Revision of Class IX Syllabus",
+    "topic": "Values and data types"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Revision of Class IX Syllabus",
+    "topic": "Operators in Java"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Revision of Class IX Syllabus",
+    "topic": "Input in Java"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Revision of Class IX Syllabus",
+    "topic": "Mathematical Library Methods"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Revision of Class IX Syllabus",
+    "topic": "Conditional constructs"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Revision of Class IX Syllabus",
+    "topic": "Iterative constructs"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Revision of Class IX Syllabus",
+    "topic": "Nested for loops"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Class as Basis of Computation",
+    "topic": "Objects encapsulate state and behaviour"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Class as Basis of Computation",
+    "topic": "Member variables and member methods"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Class as Basis of Computation",
+    "topic": "Classes as abstractions"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Class as Basis of Computation",
+    "topic": "Primitive vs composite data types"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Class as Basis of Computation",
+    "topic": "Objects as instances of a class"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "User-defined Methods",
+    "topic": "Need and syntax of methods"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "User-defined Methods",
+    "topic": "Method definition and calling"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "User-defined Methods",
+    "topic": "Method overloading"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "User-defined Methods",
+    "topic": "Call by value"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "User-defined Methods",
+    "topic": "Call by reference (definition only)"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "User-defined Methods",
+    "topic": "Actual and formal parameters"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "User-defined Methods",
+    "topic": "Static and non-static methods"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "User-defined Methods",
+    "topic": "Pure and impure methods"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "User-defined Methods",
+    "topic": "Returning values from methods"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Constructors",
+    "topic": "Definition and characteristics"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Constructors",
+    "topic": "Default constructor"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Constructors",
+    "topic": "Parameterized constructor"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Constructors",
+    "topic": "Constructor overloading"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Constructors",
+    "topic": "Difference between constructor and method"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Library Classes",
+    "topic": "Wrapper classes introduction"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Library Classes",
+    "topic": "Autoboxing and Unboxing"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Library Classes",
+    "topic": "parseInt, parseLong, parseFloat, parseDouble"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Library Classes",
+    "topic": "isDigit, isLetter, isLetterOrDigit"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Library Classes",
+    "topic": "isLowerCase, isUpperCase, isWhitespace"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Library Classes",
+    "topic": "toLowerCase, toUpperCase"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Encapsulation",
+    "topic": "Access specifiers - private, protected, public"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Encapsulation",
+    "topic": "Visibility rules"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Encapsulation",
+    "topic": "Scope of variables - class, instance, argument, local"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Arrays",
+    "topic": "Definition and types of arrays"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Arrays",
+    "topic": "Declaration and initialization"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Arrays",
+    "topic": "Single dimensional array operations"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Arrays",
+    "topic": "Selection sort and bubble sort"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Arrays",
+    "topic": "Linear search and binary search"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Arrays",
+    "topic": "Double dimensional array - declaration"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Arrays",
+    "topic": "Sum of rows, columns, diagonal elements"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "Arrays",
+    "topic": "Display in matrix format"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "String Handling",
+    "topic": "String class methods overview"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "String Handling",
+    "topic": "trim, toLowerCase, toUpperCase"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "String Handling",
+    "topic": "length, charAt, indexOf, lastIndexOf"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "String Handling",
+    "topic": "concat, equals, equalsIgnoreCase"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "String Handling",
+    "topic": "compareTo, compareToIgnoreCase"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "String Handling",
+    "topic": "replace, substring"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "String Handling",
+    "topic": "startsWith, endsWith, valueOf"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "String Handling",
+    "topic": "Extracting and modifying characters"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "String Handling",
+    "topic": "Alphabetical order of strings (sort)"
+  },
+  {
+    "subject": "Computer Applications",
+    "unit": "",
+    "chapter": "String Handling",
+    "topic": "Searching for a string (linear search)"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Cell Cycle"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Interphase (G1, S, G2)"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Mitotic Phase"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Mitosis and its stages"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Meiosis (basic idea)"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Homologous chromosomes"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Crossing over"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Differences between Mitosis & Meiosis"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Structure of Chromosome"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Chromatin"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Chromatid"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "DNA structure"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Centromere"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Mendel's Laws of Inheritance"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Monohybrid Cross"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Dihybrid Cross"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Gene"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Allele"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Homozygous"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Heterozygous"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Dominant & Recessive"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Mutation"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Variation"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Phenotype"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Genotype"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Sex Determination"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "X-linked Inheritance"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Haemophilia"
+  },
+  {
+    "subject": "Biology",
+    "unit": "1",
+    "chapter": "Basic Biology",
+    "topic": "Colour Blindness"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Absorption by Roots"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Imbibition"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Diffusion"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Osmosis"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Osmotic Pressure"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Root Pressure"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Turgidity"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Flaccidity"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Plasmolysis"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Deplasmolysis"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Active Transport"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Passive Transport"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Xylem"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Ascent of Sap"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Root Hair Structure"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Cohesion"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Adhesion"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Transpirational Pull"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Conduction of Water Experiment"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Transpiration"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Ganong's Potometer"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Factors Affecting Transpiration"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Guttation"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Bleeding"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Photosynthesis"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Chloroplast"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Light Reaction"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Dark Reaction"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "ATP"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "NADPH"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Carbon Cycle"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Destarching Experiment"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Starch Test"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Auxins"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Gibberellins"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Cytokinins"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Abscisic Acid"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Ethylene"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Phototropism"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Geotropism"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Hydrotropism"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Thigmotropism"
+  },
+  {
+    "subject": "Biology",
+    "unit": "2",
+    "chapter": "Plant Physiology",
+    "topic": "Chemotropism"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Blood Composition"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "RBC"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "WBC"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Platelets"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Tissue Fluid"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Lymph"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Blood Clotting"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Structure of Heart"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Working of Heart"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Systole"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Diastole"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Double Circulation"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Pulse"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Blood Pressure"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Arteries"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Veins"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Capillaries"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Spleen"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Tonsils"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "ABO Blood Groups"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Rh Factor"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Hepatic Portal System"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Excretory Organs"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Kidney"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Urinary System"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Nephron"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Ultrafiltration"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Selective Reabsorption"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Tubular Secretion"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Neuron"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Brain"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Spinal Cord"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Reflex Action"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Voluntary & Involuntary Actions"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Eye Structure"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Ear Structure"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Eye Defects"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Myopia"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Hypermetropia"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Presbyopia"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Astigmatism"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Cataract"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Endocrine Glands"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Exocrine Glands"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Pituitary Gland"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Thyroid Gland"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Adrenal Gland"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Pancreas"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Hormones"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Feedback Mechanism"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Male Reproductive System"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Female Reproductive System"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Fertilization"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Implantation"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Placenta"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Gestation"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Parturition"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Foetal Membranes"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Amniotic Fluid"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Menstrual Cycle"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Testosterone"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Oestrogen"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Progesterone"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Identical Twins"
+  },
+  {
+    "subject": "Biology",
+    "unit": "3",
+    "chapter": "Human Anatomy",
+    "topic": "Fraternal Twins"
+  },
+  {
+    "subject": "Biology",
+    "unit": "4",
+    "chapter": "Population",
+    "topic": "Population Explosion"
+  },
+  {
+    "subject": "Biology",
+    "unit": "4",
+    "chapter": "Population",
+    "topic": "Population Density"
+  },
+  {
+    "subject": "Biology",
+    "unit": "4",
+    "chapter": "Population",
+    "topic": "Birth Rate"
+  },
+  {
+    "subject": "Biology",
+    "unit": "4",
+    "chapter": "Population",
+    "topic": "Death Rate"
+  },
+  {
+    "subject": "Biology",
+    "unit": "4",
+    "chapter": "Population",
+    "topic": "Growth Rate"
+  },
+  {
+    "subject": "Biology",
+    "unit": "4",
+    "chapter": "Population",
+    "topic": "Population Control"
+  },
+  {
+    "subject": "Biology",
+    "unit": "4",
+    "chapter": "Population",
+    "topic": "Tubectomy"
+  },
+  {
+    "subject": "Biology",
+    "unit": "4",
+    "chapter": "Population",
+    "topic": "Vasectomy"
+  },
+  {
+    "subject": "Biology",
+    "unit": "5",
+    "chapter": "Human Evolution",
+    "topic": "Australopithecus"
+  },
+  {
+    "subject": "Biology",
+    "unit": "5",
+    "chapter": "Human Evolution",
+    "topic": "Homo habilis"
+  },
+  {
+    "subject": "Biology",
+    "unit": "5",
+    "chapter": "Human Evolution",
+    "topic": "Homo erectus"
+  },
+  {
+    "subject": "Biology",
+    "unit": "5",
+    "chapter": "Human Evolution",
+    "topic": "Neanderthal"
+  },
+  {
+    "subject": "Biology",
+    "unit": "5",
+    "chapter": "Human Evolution",
+    "topic": "Cro-Magnon"
+  },
+  {
+    "subject": "Biology",
+    "unit": "5",
+    "chapter": "Human Evolution",
+    "topic": "Homo sapiens sapiens"
+  },
+  {
+    "subject": "Biology",
+    "unit": "5",
+    "chapter": "Human Evolution",
+    "topic": "Lamarck Theory"
+  },
+  {
+    "subject": "Biology",
+    "unit": "5",
+    "chapter": "Human Evolution",
+    "topic": "Darwin Theory"
+  },
+  {
+    "subject": "Biology",
+    "unit": "5",
+    "chapter": "Human Evolution",
+    "topic": "Natural Selection"
+  },
+  {
+    "subject": "Biology",
+    "unit": "5",
+    "chapter": "Human Evolution",
+    "topic": "Peppered Moth"
+  },
+  {
+    "subject": "Biology",
+    "unit": "6",
+    "chapter": "Pollution",
+    "topic": "Air Pollution"
+  },
+  {
+    "subject": "Biology",
+    "unit": "6",
+    "chapter": "Pollution",
+    "topic": "Water Pollution"
+  },
+  {
+    "subject": "Biology",
+    "unit": "6",
+    "chapter": "Pollution",
+    "topic": "Soil Pollution"
+  },
+  {
+    "subject": "Biology",
+    "unit": "6",
+    "chapter": "Pollution",
+    "topic": "Thermal Pollution"
+  },
+  {
+    "subject": "Biology",
+    "unit": "6",
+    "chapter": "Pollution",
+    "topic": "Biomedical Waste"
+  },
+  {
+    "subject": "Biology",
+    "unit": "6",
+    "chapter": "Pollution",
+    "topic": "Radiation Pollution"
+  },
+  {
+    "subject": "Biology",
+    "unit": "6",
+    "chapter": "Pollution",
+    "topic": "Noise Pollution"
+  },
+  {
+    "subject": "Biology",
+    "unit": "6",
+    "chapter": "Pollution",
+    "topic": "Biodegradable Waste"
+  },
+  {
+    "subject": "Biology",
+    "unit": "6",
+    "chapter": "Pollution",
+    "topic": "Non-biodegradable Waste"
+  },
+  {
+    "subject": "Biology",
+    "unit": "6",
+    "chapter": "Pollution",
+    "topic": "Greenhouse Effect"
+  },
+  {
+    "subject": "Biology",
+    "unit": "6",
+    "chapter": "Pollution",
+    "topic": "Global Warming"
+  },
+  {
+    "subject": "Biology",
+    "unit": "6",
+    "chapter": "Pollution",
+    "topic": "Acid Rain"
+  },
+  {
+    "subject": "Biology",
+    "unit": "6",
+    "chapter": "Pollution",
+    "topic": "Ozone Layer Depletion"
+  },
+  {
+    "subject": "Biology",
+    "unit": "6",
+    "chapter": "Pollution",
+    "topic": "Pollution Control Measures"
+  },
+  {
+    "subject": "Biology",
+    "unit": "6",
+    "chapter": "Pollution",
+    "topic": "Swachh Bharat Abhiyan"
+  },
+  {
+    "subject": "Biology",
+    "unit": "7",
+    "chapter": "Waste Management",
+    "topic": "Sources of Waste"
+  },
+  {
+    "subject": "Biology",
+    "unit": "7",
+    "chapter": "Waste Management",
+    "topic": "Domestic Waste"
+  },
+  {
+    "subject": "Biology",
+    "unit": "7",
+    "chapter": "Waste Management",
+    "topic": "Industrial Waste"
+  },
+  {
+    "subject": "Biology",
+    "unit": "7",
+    "chapter": "Waste Management",
+    "topic": "Agricultural Waste"
+  },
+  {
+    "subject": "Biology",
+    "unit": "7",
+    "chapter": "Waste Management",
+    "topic": "Municipal Sewage"
+  },
+  {
+    "subject": "Biology",
+    "unit": "7",
+    "chapter": "Waste Management",
+    "topic": "E-Waste"
+  },
+  {
+    "subject": "Biology",
+    "unit": "7",
+    "chapter": "Waste Management",
+    "topic": "Waste Segregation"
+  },
+  {
+    "subject": "Biology",
+    "unit": "7",
+    "chapter": "Waste Management",
+    "topic": "Composting"
+  },
+  {
+    "subject": "Biology",
+    "unit": "7",
+    "chapter": "Waste Management",
+    "topic": "Incineration"
+  },
+  {
+    "subject": "Biology",
+    "unit": "7",
+    "chapter": "Waste Management",
+    "topic": "Sewage Treatment"
+  },
+  {
+    "subject": "Biology",
+    "unit": "7",
+    "chapter": "Waste Management",
+    "topic": "Scrubbers"
+  },
+  {
+    "subject": "Biology",
+    "unit": "7",
+    "chapter": "Waste Management",
+    "topic": "Electrostatic Precipitators"
+  }
+]

@@ -1,2 +1,2 @@
 # ICSE10GO-AI
-An intelligent ICSE Class X preparation platform featuring comprehensive syllabus tracking, AI-powered learning, smart revision, answer evaluation and personalised examination readiness analysis.
+Prototype with student, teacher and parent accounts, private one-time linking, syllabus tracking and teacher-created short-answer assessments. Run `pip install -r requirements.txt` then `streamlit run app.py`. SQLite persists locally; cloud ephemeral disks may reset. Use synthetic accounts only for public demonstrations. Adult identity verification, production security review, durable hosted database, AI grading, verified learning content and official syllabus validation are not implemented. Do not upload the database to GitHub.
